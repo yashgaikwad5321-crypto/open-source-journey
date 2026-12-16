@@ -1,0 +1,26 @@
+open-source-journey/
+│
+├── README.md
+│
+├── Python/
+│   ├── marksheet.py
+│   ├── stone_paper_scissors.py
+│   └── practice/
+│       ├── prime_number.py
+│       └── factorial.py
+│
+├── Java/
+│   ├── basics/
+│   │   ├── EvenOdd.java
+│   │   ├── LargestNumber.java
+│   │   └── Factors.java
+│   │
+│   ├── loops/
+│   │   ├── Fibonacci.java
+│   │   └── Factorial.java
+│   │
+│   └── projects/
+│       └── Calculator.java
+│
+└── Linux/
+    └── commands.md
